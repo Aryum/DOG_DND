@@ -1,5 +1,6 @@
 {
 	"nodes":[
+		{"id":"da3f857735542410","x":1422,"y":1649,"width":250,"height":60,"type":"text","text":""},
 		{"id":"f829a1c42a6fa379","type":"text","text":"You go upstairs to your tooms. After everything that happened today you manage to fall fast asleep. You get some strange dreams.\n- About a scholar teaching a young prince the ways to lead a kingdom\n- You dream about a young man getting lost on a battlefield\n- You dream about two kids stealing food from the streets\n- And about a man and a woman teaching their daughter how to wield a bow \n","x":111,"y":-295,"width":809,"height":215},
 		{"id":"8e4d4014fed81edb","type":"text","text":"Dream","x":-260,"y":-217,"width":250,"height":60},
 		{"id":"9762f8ff5c647b78","type":"text","text":"Wake up\n","x":-260,"y":125,"width":250,"height":60},
