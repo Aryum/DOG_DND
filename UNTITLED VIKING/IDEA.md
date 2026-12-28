@@ -1,0 +1,1 @@
+Hunting party that need to set objective killing one and sparing the other might lead to consequencesW 
